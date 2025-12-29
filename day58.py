@@ -1,0 +1,6 @@
+my_tuple = (10,20,30)
+tuple_iterators = iter(my_tuple)
+print("/n tuple_iterators :")
+print(next(tuple_iterators))
+print(next(tuple_iterators))
+print(next(tuple_iterators))

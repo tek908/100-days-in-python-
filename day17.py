@@ -1,0 +1,6 @@
+name = input("input your name :")
+age  = input("input your age  :")
+mood = input ("input your feeling :")
+email = input("input your email :")
+print(f"HI!!! my name is {name} i'm {age} years old,and now i'm {mood},if you want to contact me this my email {email}")
+print("thank!!!!!!!!!!!")

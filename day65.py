@@ -1,0 +1,1 @@
+print("BIGGER" if 1>2 else "SMALLER")
